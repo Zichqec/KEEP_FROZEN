@@ -216,7 +216,7 @@ OnAiTalk
 
 OnKeyPress
 {
-	if reference0 == "t"; "\![raise,OnAiTalk]"
+	if reference0 == "t"; "\![raise,OnAiTalk]" //TODO i want it to update the surface if you prompt for dialogue otherwise there is a bug where the surface doesn't update if you keep prompting when it rolls over...
 	elseif reference0 == "r"; LastTalk
 }
 
