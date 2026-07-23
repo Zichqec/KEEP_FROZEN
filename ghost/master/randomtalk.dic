@@ -18,6 +18,7 @@ RandomTalk
 			}
 			else; _script += ToMeltCase(ThingsThatAreCold)
 		}
+		if GhostIsOpen("Snowflakes"); _script += "\![raiseother,Flakes of Fancy,OnThingsThatAreCold,%(meltphase),%(CurrentNeedlePokes),%(CurrentRefusals)]"
 		_script += "\![is-aitalk]"
 		_script
 		CurrentNeedlePokes = 0

@@ -52,3 +52,25 @@ br
 	if SHIORI3FW.BalloonName == "Thaw"; "\n"
 	else; " "
 }
+
+
+//This uses the SAKURA NAME
+GhostIsOpen
+{
+	ASEARCH(_argv[0],CurrentlyOpenGhosts) != -1
+}
+
+//This uses the GHOST NAME
+GhostIsInstalled
+{
+	ASEARCH(_argv[0],installedghostlist) != -1
+}
+
+On_otherghostname
+{
+	CurrentlyOpenGhosts = IARRAY
+	foreach reference.raw; _ref
+	{
+		CurrentlyOpenGhosts ,= _ref[0,C_BYTE1]
+	}
+}
