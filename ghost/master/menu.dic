@@ -5,8 +5,7 @@ OnMainMenu : all
 	
 	if meltphase == 1 || meltphase == 2
 	{
-		_p = "P"; if meltphase == 2; _p = "p"
-		"%(_p)lease put me in the freezer.\_q"
+		"%(ToMeltCase('Please put me in the freezer.'))\_q"
 		"\n\n\![*]\q[Ok,OnFreezeCube]  \![*]\q[No,OnRefuse]\n\n[half]"
 	}
 	else; "\_q"
