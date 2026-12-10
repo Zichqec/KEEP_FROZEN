@@ -26,14 +26,6 @@ RandomTalk
 	}
 }
 
-ToMeltCase
-{
-	_input = _argv[0]
-	if meltphase == 2; TOLOWER(_input)
-	elseif meltphase == 0; TOUPPER(_input)
-	else; _input
-}
-
 ThingsThatAreCold : nonoverlap
 {
 	"Snow"
