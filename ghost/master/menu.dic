@@ -3,7 +3,11 @@ OnMainMenu : all
 	if reference0 == "collected"; "\C\![lock,balloonrepaint]\c"
 	"\0\*\b[2]\![set,autoscroll,disable]%(s)"
 	
-	if meltphase == 1 || meltphase == 2
+	if meltphase < 3 && IsColdOut
+	{
+		"%(ToMeltCase('Ah, nice and cold.'))\_q\n\n"
+	}
+	elseif meltphase == 1 || meltphase == 2
 	{
 		"%(ToMeltCase('Please put me in the freezer.'))\_q"
 		"\n\n\![*]\q[Ok,OnFreezeCube]  \![*]\q[No,OnRefuse]\n\n[half]"

@@ -35,6 +35,8 @@ OnInitialize
 		LastTalk = ""
 		CurrentNeedlePokes = 0
 		CurrentRefusals = 0
+		FOF.Snowfall = 0
+		FOF.SnowObjects = 0
 	}
 	
 	if !ISVAR("AutoAdjust"); AutoAdjust = 1
@@ -227,8 +229,11 @@ OnMouseDoubleClick
 
 OnSecondChange
 {
+	if !IsColdOut
+	{
 		MeltTimer--
 		if MeltTimer < 0; MeltTimer = 0 //TODO unsure if I actually want to bound it or not...
+	}
 	
 	_newphase = 0
 	case MeltTimer

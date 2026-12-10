@@ -75,6 +75,18 @@ On_otherghostname
 	}
 }
 
+OnFlakesOfFancyStateNotify
+{
+	FOF.Snowfall = reference0
+	FOF.SnowObjects = reference2 + reference3 + reference4
+}
+
+IsColdOut
+{
+	if GhostIsOpen("Snowflakes") && (FOF.Snowfall > 0 || FOF.SnowObjects > 0); 1
+	else; 0
+}
+
 ResetMeltTimer
 {
 	MeltTimer = 2700
