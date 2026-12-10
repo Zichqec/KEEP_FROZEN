@@ -35,7 +35,7 @@ OnMainMenu : all
 
 OnFreezeCube
 {
-	phasecountdown = GETSECCOUNT
+	ResetMeltTimer
 	meltphase = 0
 	
 	s
@@ -53,7 +53,7 @@ OnNewCube
 	if meltphase != 3 && (GETSECCOUNT - cubelifestart) > 300; SaveCubeTime
 	meltphase = 0
 	cubelifestart = GETSECCOUNT
-	phasecountdown = GETSECCOUNT
+	ResetMeltTimer
 	
 	s("new")
 }

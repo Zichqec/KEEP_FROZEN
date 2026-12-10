@@ -74,3 +74,9 @@ On_otherghostname
 		CurrentlyOpenGhosts ,= _ref[0,C_BYTE1]
 	}
 }
+
+ResetMeltTimer
+{
+	MeltTimer = 2700
+}
+}

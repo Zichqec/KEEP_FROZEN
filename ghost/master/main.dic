@@ -9,8 +9,8 @@ OnFirstBoot
 	DisplayedItems = IARRAY
 	ItemsThatHaveBeenDisplayed = IARRAY
 	meltphase = 0
+	ResetMeltTimer
 	cubelifestart = GETSECCOUNT
-	phasecountdown = GETSECCOUNT
 	LastTalk = ""
 	CurrentNeedlePokes = 0 //Current
 	NeedlePokes = IARRAY //Over time
@@ -30,7 +30,7 @@ OnInitialize
 	{
 		meltphase = 0
 		cubelifestart = GETSECCOUNT
-		phasecountdown = GETSECCOUNT
+		ResetMeltTimer
 		RecentItems = IARRAY
 		LastTalk = ""
 		CurrentNeedlePokes = 0
@@ -227,21 +227,21 @@ OnMouseDoubleClick
 
 OnSecondChange
 {
-	_sec = GETSECCOUNT
-	_time = _sec - phasecountdown
+		MeltTimer--
+		if MeltTimer < 0; MeltTimer = 0 //TODO unsure if I actually want to bound it or not...
 	
 	_newphase = 0
-	case _time
+	case MeltTimer
 	{
-		when 0-1199 //Full
+		when 1501-2700 //Full
 		{
 			_newphase = 0
 		}
-		when 1200-2099 //Mid
+		when 601-1500 //Mid
 		{
 			_newphase = 1
 		}
-		when 2100-2699 //Tiny
+		when 1-600 //Tiny
 		{
 			_newphase = 2
 		}
@@ -251,9 +251,17 @@ OnSecondChange
 		}
 	}
 	
+	//Old timing:
 	//1200 - 20 mins
 	//2100 - 20 mins + 15 mins
 	//2700 - 20 mins + 15 mins + 10 mins
+	
+	//New timing (it's the same even though it feels wrong):
+	//600 -  10 mins
+	//1500 - 15 mins (900 + 600)
+	//2700 - 20 mins (1200 + 900 + 600)
+	
+	
 	if _newphase != meltphase
 	{
 		LOGGING("newphase != meltphase")
