@@ -114,5 +114,10 @@ sakura.bindgroup1000.name,Object,Loaf
 sakura.bindgroup1001.name,Object,Sandwich Slice
 sakura.bindgroup1002.name,Object,Brioche Roll
 sakura.bindgroup1003.name,Object,Baguette
+sakura.bindgroup1004.name,Object,Cupcake - Purple
+sakura.bindgroup1005.name,Object,Cupcake - Pink
+sakura.bindgroup1006.name,Object,Cupcake - Green
+sakura.bindgroup1007.name,Object,Cupcake - Blue
+sakura.bindgroup1008.name,Object,Cupcake - Velvet
 
 sakura.menuitem0,10100

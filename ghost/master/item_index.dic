@@ -91,4 +91,9 @@ ItemDisplayInfo : array
 	"Bread,Sandwich Slice,1001"
 	"Bread,Brioche Roll,1002"
 	"Bread,Baguette,1003"
+	"Bread,Cupcake - Purple,1004"
+	"Bread,Cupcake - Pink,1005"
+	"Bread,Cupcake - Green,1006"
+	"Bread,Cupcake - Blue,1007"
+	"Bread,Cupcake - Velvet,1008"
 }
