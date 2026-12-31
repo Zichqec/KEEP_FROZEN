@@ -194,6 +194,7 @@ OnCollectionView : all
 	}
 	
 	_categories = ASORT("string,ascending",_categories)
+	_i = 0
 	foreach _categories; _category
 	{
 		if _category == reference0; "\_a[OnCollectionView,%(_category)]%(_category)\_a"
@@ -201,7 +202,9 @@ OnCollectionView : all
 		
 		//if _category == "Marbles" && SHIORI3FW.BalloonName == "Thaw"; "\n"
 		//else; "  "
-		"  "
+		_i++
+		if _i % 3 == 0 && SHIORI3FW.BalloonName == "Thaw"; "\n"
+		else; "  "
 	}
 	"\n\n"
 	_items
