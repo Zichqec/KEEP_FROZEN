@@ -28,6 +28,11 @@ RandomTalk
 
 ThingsThatAreCold : nonoverlap
 {
+	parallel ColdThingsArray
+}
+
+ColdThingsArray : array
+{
 	"Snow"
 	"Ice"
 	"Frozen Fish"
@@ -480,6 +485,9 @@ ThingsThatAreCold : nonoverlap
 	"Moving Furniture And Chipping Paint On The Wall"
 	"Spilling Water On Your Sketchbook"
 }
+
+//TO CHECK FOR DUPLICATE ENTRIES open the aigraph and compare the top two values
+//If there are no duplicates, those values will match
 
 sodapop
 {

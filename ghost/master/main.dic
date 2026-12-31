@@ -345,12 +345,14 @@ On_getaistate
 {
 	if SHIORI3FW.DebugMode
 	{
-		"%(OUTPUTNUM('ThingsThatAreCold')),/
+		"%(ARRAYSIZE(ColdThingsArray)),/
+		%(ARRAYSIZE(ARRAYDEDUP(ColdThingsArray))),/
 		%(ARRAYSIZE(ItemDisplayInfo)),/
 		%(OUTPUTNUM('sodapop')),/
 		" + C_BYTE1 + /
 		
 		"Things That Are Cold,/
+		(dupe check),/
 		Items,/
 		sodapop,/
 		" + C_BYTE1
