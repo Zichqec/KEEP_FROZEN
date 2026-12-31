@@ -27,6 +27,7 @@ ItemDisplayInfo : array
 	"Fruit,Egg - Brown,305"
 	"Fruit,Egg - White,306"
 	"Fruit,Tree,307"
+	"Fruit,Carrot,308"
 	
 	"Accessory,Candle - Red,400"
 	"Accessory,Candle - Blue,401"
@@ -63,9 +64,8 @@ ItemDisplayInfo : array
 	"Cold,Coal,604"
 	"Cold,Ice Cube,605"
 	"Cold,Popsicle Stick,606"
-	"Cold,Carrot,607"
-	"Cold,Stick,608"
-	"Cold,Snowball,609"
+	"Cold,Stick,607"
+	"Cold,Snowball,608"
 	
 	"Deco,Vase - Blue,700"
 	"Deco,Vase - Red,701"

@@ -38,6 +38,7 @@ sakura.bindgroup304.name,Object,Mushroom - Brown
 sakura.bindgroup305.name,Object,Egg - Brown
 sakura.bindgroup306.name,Object,Egg - White
 sakura.bindgroup307.name,Object,Tree
+sakura.bindgroup308.name,Object,Carrot
 
 sakura.bindgroup400.name,Object,Candle - Red
 sakura.bindgroup400.addid,40000
@@ -85,9 +86,8 @@ sakura.bindgroup603.name,Object,Snowflake
 sakura.bindgroup604.name,Object,Coal
 sakura.bindgroup605.name,Object,Ice Cube
 sakura.bindgroup606.name,Object,Popsicle Stick
-sakura.bindgroup607.name,Object,Carrot
-sakura.bindgroup608.name,Object,Stick
-sakura.bindgroup609.name,Object,Snowball
+sakura.bindgroup607.name,Object,Stick
+sakura.bindgroup608.name,Object,Snowball
 
 sakura.bindgroup700.name,Object,Vase - Blue
 sakura.bindgroup701.name,Object,Vase - Red

@@ -194,6 +194,9 @@ surface.append0-3
 	animation307.interval,bind
 	animation307.pattern0,overlay,307,0,0,0
 	
+	animation308.interval,bind
+	animation308.pattern0,overlay,308,0,0,0
+	
 	
 	//Accessories
 	animation400.interval,bind
@@ -304,9 +307,6 @@ surface.append0-3
 	
 	animation608.interval,bind
 	animation608.pattern0,overlay,608,0,0,0
-	
-	animation609.interval,bind
-	animation609.pattern0,overlay,609,0,0,0
 	
 	
 	//Deco
