@@ -150,6 +150,9 @@ surface.append0-3
 	animation107.interval,bind
 	animation107.pattern0,overlay,107,0,0,0
 	
+	animation108.interval,bind
+	animation108.pattern0,overlay,108,0,0,0
+	
 	
 	//Marble
 	animation200.interval,bind
@@ -163,6 +166,9 @@ surface.append0-3
 	
 	animation203.interval,bind
 	animation203.pattern0,overlay,203,0,0,0
+	
+	animation204.interval,bind
+	animation204.pattern0,overlay,204,0,0,0
 	
 	
 	//Fruit
@@ -295,6 +301,15 @@ surface.append0-3
 	animation606.interval,bind
 	animation606.pattern0,overlay,606,0,0,0
 	
+	animation607.interval,bind
+	animation607.pattern0,overlay,607,0,0,0
+	
+	animation608.interval,bind
+	animation608.pattern0,overlay,608,0,0,0
+	
+	animation609.interval,bind
+	animation609.pattern0,overlay,609,0,0,0
+	
 	
 	//Deco
 	animation700.interval,bind
@@ -361,6 +376,21 @@ surface.append0-3
 	animation908.pattern8,overlay,90808,100,0,0
 	animation908.pattern9,overlay,90808,100,0,0
 	animation908.option,shared-index
+	
+	
+	//Bread
+	animation1000.interval,bind
+	animation1000.pattern0,overlay,1000,0,0,0
+	
+	animation1001.interval,bind
+	animation1001.pattern0,overlay,1001,0,0,0
+	
+	animation1002.interval,bind
+	animation1002.pattern0,overlay,1002,0,0,0
+	
+	animation1003.interval,bind
+	animation1003.pattern0,overlay,1003,0,0,0
+	
 	
 	//Candle flames
 	animation40000.interval,bind + always

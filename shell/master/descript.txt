@@ -22,11 +22,13 @@ sakura.bindgroup104.name,Object,Water
 sakura.bindgroup105.name,Object,Plush
 sakura.bindgroup106.name,Object,Bow and Bell
 sakura.bindgroup107.name,Object,Traffic Cone
+sakura.bindgroup108.name,Object,Raisin
 
 sakura.bindgroup200.name,Object,Sea Turtle
 sakura.bindgroup201.name,Object,Sea Purple
 sakura.bindgroup202.name,Object,Unicorn
 sakura.bindgroup203.name,Object,The Moon
+sakura.bindgroup204.name,Object,Mini Snowball
 
 sakura.bindgroup300.name,Object,Cherries
 sakura.bindgroup301.name,Object,Banana
@@ -83,6 +85,9 @@ sakura.bindgroup603.name,Object,Snowflake
 sakura.bindgroup604.name,Object,Coal
 sakura.bindgroup605.name,Object,Ice Cube
 sakura.bindgroup606.name,Object,Popsicle Stick
+sakura.bindgroup607.name,Object,Carrot
+sakura.bindgroup608.name,Object,Stick
+sakura.bindgroup609.name,Object,Snowball
 
 sakura.bindgroup700.name,Object,Vase - Blue
 sakura.bindgroup701.name,Object,Vase - Red
@@ -104,5 +109,10 @@ sakura.bindgroup903.name,Object,Nebula - Prismatic
 sakura.bindgroup904.name,Object,Galaxy - C
 
 sakura.bindgroup908.name,Object,Vortex
+
+sakura.bindgroup1000.name,Object,Loaf
+sakura.bindgroup1001.name,Object,Sandwich Slice
+sakura.bindgroup1002.name,Object,Brioche Roll
+sakura.bindgroup1003.name,Object,Baguette
 
 sakura.menuitem0,10100

@@ -11,11 +11,13 @@ ItemDisplayInfo : array
 	"Misc,Plush,105"
 	"Misc,Bow and Bell,106"
 	"Misc,Traffic Cone,107"
+	"Misc,Raisin,108"
 	
 	"Marble,Sea Turtle,200"
 	"Marble,Sea Purple,201"
 	"Marble,Unicorn,202"
 	"Marble,The Moon,203"
+	"Marble,Mini Snowball,204"
 	
 	"Fruit,Cherries,300"
 	"Fruit,Banana,301"
@@ -61,6 +63,9 @@ ItemDisplayInfo : array
 	"Cold,Coal,604"
 	"Cold,Ice Cube,605"
 	"Cold,Popsicle Stick,606"
+	"Cold,Carrot,607"
+	"Cold,Stick,608"
+	"Cold,Snowball,609"
 	
 	"Deco,Vase - Blue,700"
 	"Deco,Vase - Red,701"
@@ -81,4 +86,9 @@ ItemDisplayInfo : array
 	"Celestial,Nebula - Prismatic,903"
 	"Celestial,Galaxy - C,904"
 	"Celestial,Vortex,908"
+	
+	"Bread,Loaf,1000"
+	"Bread,Sandwich Slice,1001"
+	"Bread,Brioche Roll,1002"
+	"Bread,Baguette,1003"
 }
