@@ -435,3 +435,26 @@ ghostver
 {
 	"1.1.6"
 }
+
+On_sakura.recommendsites
+{
+	FormatLinks(recommendsites)
+}
+
+recommendsites : array
+{
+	"Galla"; "https://gallathegalla.github.io/gtg-ghosts/"
+	"Zichqec"; "https://ukagaka.zichqec.com/"
+}
+
+On_sakura.portalsites
+{
+	FormatLinks(portalsites)
+}
+
+portalsites : array
+{
+	"Leave a Review"; "https://docs.google.com/forms/d/e/1FAIpQLSfj2td99a2TfQoBLKrvPCd8mC7210JW5dsuf7WQfcH3j9QA_g/viewform"
+	"Ghost Masquerade 5"; "https://earlduant.blog.fc2.com/blog-entry-875.html"
+	"Event afterword"; "https://earlduant.blog.fc2.com/blog-entry-876.html"
+}
