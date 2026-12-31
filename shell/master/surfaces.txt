@@ -148,9 +148,6 @@ surface.append0-3
 	animation107.interval,bind
 	animation107.pattern0,overlay,107,0,0,0
 	
-	animation108.interval,bind
-	animation108.pattern0,overlay,108,0,0,0
-	
 	
 	//Marble
 	animation200.interval,bind
@@ -196,6 +193,9 @@ surface.append0-3
 	
 	animation308.interval,bind
 	animation308.pattern0,overlay,308,0,0,0
+	
+	animation309.interval,bind
+	animation309.pattern0,overlay,309,0,0,0
 	
 	
 	//Accessories

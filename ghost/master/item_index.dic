@@ -11,7 +11,6 @@ ItemDisplayInfo : array
 	"Misc,Plush,105"
 	"Misc,Bow and Bell,106"
 	"Misc,Traffic Cone,107"
-	"Misc,Raisin,108"
 	
 	"Marble,Sea Turtle,200"
 	"Marble,Sea Purple,201"
@@ -28,6 +27,7 @@ ItemDisplayInfo : array
 	"Fruit,Egg - White,306"
 	"Fruit,Tree,307"
 	"Fruit,Carrot,308"
+	"Fruit,Raisin,309"
 	
 	"Accessory,Candle - Red,400"
 	"Accessory,Candle - Blue,401"

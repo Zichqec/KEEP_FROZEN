@@ -22,7 +22,6 @@ sakura.bindgroup104.name,Object,Water
 sakura.bindgroup105.name,Object,Plush
 sakura.bindgroup106.name,Object,Bow and Bell
 sakura.bindgroup107.name,Object,Traffic Cone
-sakura.bindgroup108.name,Object,Raisin
 
 sakura.bindgroup200.name,Object,Sea Turtle
 sakura.bindgroup201.name,Object,Sea Purple
@@ -39,6 +38,7 @@ sakura.bindgroup305.name,Object,Egg - Brown
 sakura.bindgroup306.name,Object,Egg - White
 sakura.bindgroup307.name,Object,Tree
 sakura.bindgroup308.name,Object,Carrot
+sakura.bindgroup309.name,Object,Raisin
 
 sakura.bindgroup400.name,Object,Candle - Red
 sakura.bindgroup400.addid,40000
