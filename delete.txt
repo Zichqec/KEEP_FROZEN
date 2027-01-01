@@ -14,9 +14,6 @@ shell\master\surface154.png
 shell\master\surface155.png
 shell\master\surface156.png
 shell\master\surface157.png
-shell\master\surface1000.png
-shell\master\surface1001.png
-shell\master\surface1002.png
 shell\master\surface1010.png
 shell\master\surface1011.png
 shell\master\surface1012.png
