@@ -200,6 +200,8 @@ OnTranslate
 		elseif _len >= 200; _talk = "\b[2]" + _talk
 	}
 	
+	if "OnSpectrePlugin.Possession" _in_ _talk; _talk = REPLACE(_talk,"\s[0]","\s[%(meltphase)]")
+	
 	TOSTR(_talk)
 }
 
