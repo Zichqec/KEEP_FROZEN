@@ -1,7 +1,7 @@
 RandomTalk
 {
 	if meltphase < 3
-	{		
+	{
 		_script = ToMeltCase("Things That Are Cold: ")
 		for _i = 0; _i < 3; _i++
 		{
